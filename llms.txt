@@ -7,6 +7,13 @@
 - 연락처: 02-558-0701 / info@alignip.co.kr / 평일 09:00–18:00
 - 웹사이트 언어: 한국어, English, 中文, 日本語
 
+## 분야별 변리사 안내
+- [화학 변리사](https://www.alignip.co.kr/static/ko/chemistry-patent-attorney.html): 화학 변리사를 찾으신다면 — 조성물·제조방법·수치한정 청구항 설계, 실험설계 단계의 특허논리 설계, 화학특허 무효조사까지. 삼성·현대 등 IP 선도기업 실무 경험의 얼라인특허 장신우 변리사가 직접 맡습니다.
+- [소재 변리사](https://www.alignip.co.kr/static/ko/materials-patent-attorney.html): 소재 변리사가 필요하신가요? 반도체 소재(솔더·패키징), 이차전지 전극·전해질·분리막, OLED·디스플레이 소재의 특허 출원과 OA 대응, 무효·침해 조사를 얼라인특허 변리사가 직접 수행합니다.
+- [의료기기 변리사](https://www.alignip.co.kr/static/ko/medical-device-patent-attorney.html): 의료기기 변리사를 찾으신다면 — 바이오센서·혈당측정·진단기기·디지털헬스 발명의 특허 출원과 OA 대응, 글로벌 분쟁이 많은 의료기기 분야의 소송사례 분석과 FTO·회피설계를 얼라인특허 장신우 대표 변리사가 직접 수행합니다.
+- [특허전략](https://www.alignip.co.kr/static/ko/patent-strategy.html): 특허전략이 필요한 스타트업·중견기업을 위한 IP 컨설팅. 보유 특허 진단, 사업 방향에 맞춘 출원 로드맵, 경쟁사 특허·소송사례 분석, FTO와 회피설계, 사내 변리사 프로그램까지 얼라인특허가 설계합니다.
+- [AI 변리사](https://www.alignip.co.kr/static/ko/ai-patent-attorney.html): AI 변리사를 찾으신다면 — AI 모델 학습·추론 방법, 피지컬 AI, 데이터 처리 알고리즘, 플랫폼·비즈니스 모델 발명을 특허 적격성을 충족하는 청구항으로 설계하고, AI 분야 우선심사·초고속심사를 활용합니다. 얼라인특허 연도경 변리사가 직접 맡습니다.
+
 ## 회사·업무
 - [기업소개](https://www.alignip.co.kr/static/ko/about.html): 삼성·현대 등 IP 선도기업 실무를 경험한 변리사들이 기술과 사업을 함께 이해하고 특허·상표·IP 전략을 설계하는 서울 서초구 얼라인특허법률사무소를 소개합니다.
 - [서비스 · 업무분야](https://www.alignip.co.kr/static/ko/services.html): 특허·실용신안·디자인·상표 출원과 의견제출통지 대응, PCT·마드리드 해외출원, 무효·침해 조사(FTO), 심판·소송, IP 포트폴리오·경영전략 컨설팅까지 얼라인특허법률사무소의 업무분야입니다.
