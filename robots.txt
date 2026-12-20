@@ -42,4 +42,3 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://www.alignip.co.kr/sitemap.xml
-# RSS: https://www.alignip.co.kr/rss.xml
